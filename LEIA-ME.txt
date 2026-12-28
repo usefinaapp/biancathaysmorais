@@ -1,0 +1,22 @@
+COMO COLOCAR O SITE NO AR (GitHub Pages)
+
+O site vem em 2 zips porque os videos pesam bastante. Voce precisa dos DOIS:
+- site-parte-1.zip: index.html, .nojekyll e a pasta videos (primeira parte)
+- site-parte-2.zip: a pasta videos (segunda parte, so videos)
+Nao precisa mexer em nenhum arquivo.
+
+PASSO A PASSO
+1. Descompacte os dois zips. Crie uma pasta nova e junte tudo: coloque o index.html (e o .nojekyll, se aparecer) na pasta, e coloque dentro de uma pasta chamada "videos" os arquivos das DUAS pastas videos (parte 1 e parte 2). No final, a pasta "videos" tem 89 arquivos.
+2. Entre em github.com e faca login. Clique em "+" e em "New repository". Escreva um nome (por exemplo: bio), deixe Public, NAO marque README e clique em "Create repository".
+3. Clique em "uploading an existing file".
+4. Primeiro envio: arraste o index.html e o .nojekyll (se tiver). Clique em "Commit changes".
+5. Segundo envio: abra o repositorio, clique em "Add file" > "Upload files" e arraste a pasta "videos" inteira. Espere terminar e clique em "Commit changes". Se o GitHub reclamar de muitos arquivos de uma vez, envie metade dos arquivos da pasta videos, confirme, e depois envie a outra metade.
+6. Va em "Settings" > "Pages". Em "Source" escolha "Deploy from a branch", em "Branch" escolha "main" e "/ (root)" e clique em "Save".
+7. Espere 1 a 3 minutos e atualize a pagina. O link do site vai aparecer no topo. Abra pelo celular e pelo computador.
+
+COMO CONFERIR
+No repositorio, o index.html precisa estar na raiz e a pasta "videos" ao lado dele. Teste abrindo o link:  SEU-LINK/videos/vm1.jpg  (se aparecer uma foto, a pasta subiu certo).
+
+SE ALGO NAO APARECER
+- Quadros vazios: a pasta "videos" nao foi enviada completa. Confira se ela tem 89 arquivos.
+- Mudou algo e nao atualizou: abra em aba anonima.
